@@ -1,0 +1,43 @@
+/* Lumen Drift — page chrome only. All in-game art is drawn on the canvas. */
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #070b1a;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: "Trebuchet MS", "Segoe UI", Verdana, sans-serif;
+  color: #cfe3ff;
+}
+
+#stage {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  padding: 12px;
+}
+
+#game {
+  display: block;
+  width: min(960px, 96vw);
+  height: auto;
+  border-radius: 10px;
+  box-shadow: 0 0 0 2px #1d2b52, 0 0 42px rgba(64, 120, 255, 0.35);
+  background: #0a1030;
+  touch-action: none;
+  cursor: crosshair;
+}
+
+#hint {
+  margin: 0;
+  font-size: 13px;
+  letter-spacing: 0.04em;
+  color: #7d92c4;
+}
